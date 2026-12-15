@@ -50,7 +50,7 @@ def upgrade() -> None:
         "document_chunks",
         ["embedding_vector"],
         postgresql_using="hnsw",
-        postgresql_opcast={"embedding_vector": "vector_cosine_ops"},
+        postgresql_ops={"embedding_vector": "vector_cosine_ops"},
     )
 
 
